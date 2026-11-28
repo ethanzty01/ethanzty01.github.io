@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Tianyi's Profile"
 title_separator          : "-"
 name                     : &name "Your Name"
 description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -24,11 +24,11 @@ repository               : "ethanzty01/ethanzty01.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Tianyi Zheng"
-  pronouns         : "He/Him"  
-  bio              : "Year 3 Ph.D. Student, supervisor: Pui-In Mak (Elvis)"
+  name             : "Tianyi Zheng, Ethan"
+  pronouns         : # URL  
+  bio              : # URL
   location         : # URL
-  employer         : "University of Macau"
+  employer         : # URL
   uri              : # URL
   email            : "EthanZheng01@outlook.com" 
 
